@@ -7,7 +7,8 @@ journal d'audit chaîné SHA-256, déploiement **Docker** durci.
 > **Statut de vérification** : le code a été rédigé sans accès à un SDK Flutter. Lancez `flutter analyze` puis
 > `flutter test` au premier démarrage ; si une erreur apparaît, copiez-la pour correction immédiate.
 https://github.com/Alliance-IUT/projet-iut
----
+---pour accéder a l'application
+https://alliance-iut.github.io/projet-iut/  
 
 ## 1. Prérequis
 
