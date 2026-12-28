@@ -47,19 +47,19 @@ Mot de passe de tous les comptes : **`Ngao@2026`** · Code MFA (enseignants, dir
 
 ## 4. Scénarios de démonstration (tests T-01 à T-06 du rapport)
 
-1. **T-01 — Notification ciblée** : connectez-vous en *Dr Mbarga* → *Nouveau cours* pour **RSI 1ʳᵉ année**, samedi 08:00.
+1. **T-01 Notification ciblée** : connectez-vous en *Dr Mbarga* → *Nouveau cours* pour **RSI 1ʳᵉ année**, samedi 08:00.
    Connectez-vous ensuite en *Étudiant RSI 1* : notification reçue. *Étudiant RSI 2* : rien.
    Bouton **Télécharger** pour exporter le planning (CSV).
-2. **T-02 — Conflit avec l'agenda personnel** : *Dr Mbarga* → *Nouveau cours*, **mercredi 10:00–12:00**.
+2. **T-02  Conflit avec l'agenda personnel** : *Dr Mbarga* → *Nouveau cours*, **mercredi 10:00–12:00**.
    Alerte avec **Reporter l'activité personnelle** et **Proposer un autre créneau libre**.
-3. **T-03 — Permutation en un clic** : *Dr Mbarga* → cours **mercredi 14:00–16:00, salle A101, RSI 1** →
+3. **T-03  Permutation en un clic** : *Dr Mbarga* → cours **mercredi 14:00–16:00, salle A101, RSI 1** →
    **Demander une permutation / libération de salle**. Déconnexion, puis *Pr Njoya* → **Permutations** →
    **Accepter la demande** : les deux plannings sont mis à jour, les promotions notifiées.
-4. **T-04 — Hors-ligne** : *Paramètres* → désactivez la connexion, envoyez un message : il passe en file ;
+4. **T-04  Hors-ligne** : *Paramètres* → désactivez la connexion, envoyez un message : il passe en file ;
    réactivez : synchronisation automatique et entrée `SYNC` dans l'audit.
-5. **T-05 — Messagerie** : *Messages* → groupes par établissement, filière et promotion ; un étudiant ne voit
+5. **T-05 Messagerie** : *Messages* → groupes par établissement, filière et promotion ; un étudiant ne voit
    que les groupes de sa promotion.
-6. **T-06 — Sécurité** : 5 mots de passe erronés → verrouillage 30 s ; en *Direction* → **Supervision SOC** →
+6. **T-06 Sécurité** : 5 mots de passe erronés → verrouillage 30 s ; en *Direction* → **Supervision SOC** →
    *Simuler un accès 403*, puis activez *Simuler une falsification* : la rupture de chaîne SHA-256 est détectée.
 
 ## 5. Architecture du code
