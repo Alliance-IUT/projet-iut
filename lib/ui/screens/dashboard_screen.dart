@@ -22,7 +22,6 @@ class DashboardScreen extends StatelessWidget {
     final next = s.nextSlot();
 
     return PageBody(
-      title: 'Bonjour, ${u.firstName} ',
       subtitle: '${fmtLongDate(now)} · ${s.tenant.name}',
       actions: [
         if (s.can(Permission.manageSlots))
